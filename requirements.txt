@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+tensorflow
+torch
+xgboost
+lightgbm
+matplotlib
+seaborn
+fastapi
+uvicorn
